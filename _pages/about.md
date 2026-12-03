@@ -72,4 +72,6 @@ latest_posts:
 
 Welcome to my personal website. I’m Lu Hongliang (卢红亮), and I received an M.E. in Mechanical Engineering from [Peking University](http://pku.edu.cn/) (2023–2026), where I was advised by Prof. [Zaiwen Wen](http://faculty.bicmr.pku.edu.cn/~wenzw/index.html). I also hold a B.E. in Robotics Engineering from PKU (2019–2023).
 
-My research lies at the intersection of Reinforcement Learning and Large Language Models, with a focus on RL for LLMs, Agentic RL, self-evolving and multi-agent systems, and LLMs for optimization modeling and decision-making. My recent work has been accepted at NeurIPS, ICLR, and ICML. I am currently at Tencent, where I focus on enhancing foundation models’ coding capabilities and their ability to complete long-horizon tasks.
+My research lies at the intersection of Reinforcement Learning and Large Language Models, with a focus on RL for LLMs, Agentic RL, self-evolving and multi-agent systems, and LLMs for optimization modeling and decision-making. My recent work has been accepted at NeurIPS, ICLR, and ICML.
+
+I am currently at Tencent, where I focus on enhancing foundation models’ coding capabilities and their ability to complete long-horizon tasks.
